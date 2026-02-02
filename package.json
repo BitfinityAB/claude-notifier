@@ -1,0 +1,19 @@
+{
+  "name": "claude-notifier",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "claude-notifier": "./index.js"
+  },
+  "scripts": {
+    "notify": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "toasted-notifier": "^10.1.0"
+  }
+}
